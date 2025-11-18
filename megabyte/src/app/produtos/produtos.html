@@ -1,0 +1,17 @@
+<div class="container mt-4">
+  <h2>Produtos</h2>
+  <input type="text" [(ngModel)]="termoBusca" placeholder="Buscar..." class="form-control mb-3">
+  <button (click)="buscar()" class="btn btn-secondary">Buscar</button>
+  <div class="row">
+    <div class="col-md-4" *ngFor="let produto of produtos">
+      <div class="card">
+        <img [src]="produto.imagem" class="card-img-top" alt="Produto">
+        <div class="card-body">
+          <h5>{{ produto.nome }}</h5>
+          <p>{{ produto.categoria }} - R$ {{ produto.preco }}</p>
+          <a [routerLink]="['/produto', produto.id]" class="btn btn-primary">Ver Detalhes</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

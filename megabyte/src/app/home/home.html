@@ -1,0 +1,16 @@
+<div class="container mt-4">
+  <h1>Bem-vindo à Megabyte!</h1>
+  <p>Loja de games e eletrônicos.</p>
+  <div class="row">
+    <div class="col-md-4" *ngFor="let produto of destaques">
+      <div class="card">
+        <img [src]="produto.imagem" class="card-img-top" alt="Produto">
+        <div class="card-body">
+          <h5>{{ produto.nome }}</h5>
+          <p>R$ {{ produto.preco }}</p>
+          <a [routerLink]="['/produto', produto.id]" class="btn btn-primary">Ver Detalhes</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

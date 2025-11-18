@@ -1,0 +1,7 @@
+<div class="container mt-4" *ngIf="produto">
+  <h2>{{ produto.nome }}</h2>
+  <img [src]="produto.imagem" alt="Produto" class="img-fluid">
+  <p>{{ produto.descricao }}</p>
+  <p>R$ {{ produto.preco }}</p>
+  <button class="btn btn-success">Comprar</button>
+</div>
